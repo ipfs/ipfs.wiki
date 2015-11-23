@@ -1,4 +1,4 @@
-= IPFS
+# IPFS
 Welcome to IPFS! Want to watch a video (https://www.youtube.com/watch?v=8CMxDNuuAiQ) to get started?
 
 ## Table of Contents (links)
