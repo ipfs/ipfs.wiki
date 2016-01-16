@@ -8,7 +8,7 @@ IPFS is a distributed file system that seeks to connect all computing devices wi
 ## Table of Contents (links)
 
 - [How IPFS Works](https://github.com/ipfs/ipfs#quick-summary)
-- [Current State of IPFS](https://github.com/ipfs/ipfs#ipfs-is-a-work-in-progress) ([Security Considerations](https://github.com/ipfs/ipfs#security-issues))
+- [Current State of IPFS](https://github.com/ipfs/ipfs#ipfs-is-a-work-in-progress) ([Security Considerations](https://github.com/ipfs/ipfs#security-issues-and-disclosures))
 - [The Specification](https://github.com/ipfs/specs)
 - [IPFS Implementations](https://github.com/ipfs-implementations)
 - [Client Libraries](https://github.com/ipfs-client-libraries)
